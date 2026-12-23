@@ -1,10 +1,9 @@
 #include<iostream>
 #include<iomanip> //For using setw(), setprecision(), ...
-#include<cmath>
 using namespace std;
 
 int main(){	
-	float loan, inter=1, pay, total=0, newb, prev,interest;
+	double loan, inter=1, pay, total=0, newb, prev,interest;
 	cout << "Enter initial loan: ";
 	cin >> loan;
 	cout << "Enter interest rate per year (%): ";
@@ -29,7 +28,7 @@ int main(){
 	//you can change input argument of 'setprecision()' to see the effect
 int i=1;
 	while(newb!=0 and newb >0){
-		
+
 		cout << fixed << setprecision(2); 
 		cout << setw(13) << left << i; 
 		if( i == 1 ){
